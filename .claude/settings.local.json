@@ -1,0 +1,17 @@
+{
+  "permissions": {
+    "allow": [
+      "Bash(npm install *)",
+      "Bash(timeout 150 npx --yes shadcn@latest init --base-color slate --yes)",
+      "Bash(echo \"EXIT:$?\")",
+      "Bash(npx --yes shadcn@latest init --help)",
+      "Bash(timeout 200 npx --yes shadcn@latest init --template next --base radix --force --yes)",
+      "Bash(timeout 200 npx --yes shadcn@latest init --template next --preset base-nova --force)",
+      "Bash(timeout 240 npx --yes shadcn@latest init --template next --preset nova --force)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\" --max-time 20 \"https://21st.dev/r/shadcn/navbar\")",
+      "Bash(curl -s --max-time 20 \"https://21st.dev/r/aceternity/bento-grid\")",
+      "Bash(timeout 240 npx --yes shadcn@latest add button card input textarea label accordion separator navigation-menu sheet badge --yes)",
+      "Bash(curl -s -o /dev/null -w \"%{http_code}\\\\n\" \"http://localhost:51158/?v=2\")"
+    ]
+  }
+}
